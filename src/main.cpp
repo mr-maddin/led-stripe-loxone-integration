@@ -89,7 +89,7 @@ void sendHTML(WiFiClient &client)
   String html = "<!DOCTYPE html><html><head>";
   html += "<meta charset='utf-8'>";
   html += "<meta name='viewport' content='width=device-width, initial-scale=1'>";
-  html += "<title>Spielküche Vali</title>";
+  html += "<title>LED Stripe Büro</title>";
   html += "<style>";
   html += "body{font-family:sans-serif;background:#1a1a2e;color:#fff;display:flex;flex-direction:column;align-items:center;padding:30px;}";
   html += "h1{font-size:1.5em;margin-bottom:30px;}";
@@ -99,7 +99,7 @@ void sendHTML(WiFiClient &client)
   html += "input[type=range]{width:100%;margin:10px 0;}";
   html += ".btn{display:block;width:100%;padding:15px;margin-top:20px;border:none;border-radius:10px;font-size:1.2em;cursor:pointer;color:#fff;font-weight:bold;}";
   html += "</style></head><body>";
-  html += "<h1>🍳 Spielküche Vali</h1>";
+  html += "<h1>🗃️ LED-Stripe Büro</h1>";
   html += "<div class='card'>";
   html += "<label>Farbe</label>";
   html += "<input type='color' id='color' value='" + hex + "' onchange='setColor(this.value)'>";
